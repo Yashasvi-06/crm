@@ -70,7 +70,12 @@ export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const [meta, setMeta] = useState<ApiMeta | null>(null);
-  const [currentUser, setCurrentUser] = useState<StaffMember | null>(null);
+  const [currentUser, setCurrentUser] = useState<StaffMember | null>({
+    id: 'mgr-1',
+    name: 'Admissions Manager',
+    email: 'manager@campusvault.edu',
+    role: 'manager',
+  } as StaffMember);
   const [clientIp, setClientIp] = useState('127.0.0.1');
   const [switchingRole, setSwitchingRole] = useState(false);
 
