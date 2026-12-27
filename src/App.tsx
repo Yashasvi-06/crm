@@ -6,10 +6,8 @@ import {
   FileText,
   Inbox,
   Kanban,
-  KeyRound,
   LayoutDashboard,
   Lock,
-  LogOut,
   Menu,
   Network,
   Plus,
@@ -20,7 +18,7 @@ import {
 } from 'lucide-react';
 import { api, getSessionToken, type ApiMeta } from './lib/api.ts';
 import { AVATAR_MAP, roleLabel } from './lib/format.ts';
-import type { AuthSessionPayload, DashboardResponse, StaffMember, StudentRecord, UserRole } from './types.ts';
+import type { DashboardResponse, StaffMember, StudentRecord, UserRole } from './types.ts';
 import { DashboardView } from './components/DashboardView.tsx';
 import { LeadsView } from './components/LeadsView.tsx';
 import { PipelineView } from './components/PipelineView.tsx';
@@ -34,7 +32,6 @@ import { SecurityBriefView } from './components/SecurityBriefView.tsx';
 import { CostAndRubricView } from './components/CostAndRubricView.tsx';
 import { StudentProfileDrawer } from './components/StudentProfileDrawer.tsx';
 import { CaptureEnquiryModal } from './components/CaptureEnquiryModal.tsx';
-import { EmployeeSignInModal } from './components/EmployeeSignInModal.tsx';
 
 type NavTab =
   | 'dashboard'
@@ -74,10 +71,8 @@ export default function App() {
 
   const [meta, setMeta] = useState<ApiMeta | null>(null);
   const [currentUser, setCurrentUser] = useState<StaffMember | null>(null);
-  const [authMethod, setAuthMethod] = useState<'password' | 'demo_sandbox'>('demo_sandbox');
   const [clientIp, setClientIp] = useState('127.0.0.1');
   const [switchingRole, setSwitchingRole] = useState(false);
-  const [signedOut, setSignedOut] = useState(false);
 
   const [dashboard, setDashboard] = useState<DashboardResponse | null>(null);
   const [dashboardLoading, setDashboardLoading] = useState(true);
@@ -92,7 +87,6 @@ export default function App() {
 
   const [selectedStudentId, setSelectedStudentId] = useState<string | null>(null);
   const [captureOpen, setCaptureOpen] = useState(false);
-  const [signInOpen, setSignInOpen] = useState(false);
   const [notice, setNotice] = useState<NoticeState | null>(null);
 
   const showNotice = useCallback((message: string, tone: NoticeState['tone'] = 'info') => {
@@ -138,14 +132,10 @@ export default function App() {
           if (cancelled) return;
           setCurrentUser(session.user);
           setClientIp(session.clientIp);
-          setAuthMethod(session.authMethod);
-        } else {
-          setSignedOut(true);
         }
       } catch (err) {
         if (!cancelled) {
-          setSignedOut(true);
-          showNotice(err instanceof Error ? err.message : 'Please sign in to continue.', 'warning');
+          showNotice(err instanceof Error ? err.message : 'Unable to connect to workspace server.', 'warning');
         }
       }
     }
@@ -178,21 +168,6 @@ export default function App() {
     };
   }, [currentUser, refreshData, showNotice]);
 
-  const applyAuthenticatedSession = (session: AuthSessionPayload) => {
-    setCurrentUser(session.user);
-    setClientIp(session.clientIp);
-    setAuthMethod(session.authMethod);
-    setSignedOut(false);
-    setSelectedStudentId(null);
-    void api.getMeta().then(setMeta).catch(() => undefined);
-    showNotice(
-      session.authMethod === 'password'
-        ? `Signed in securely as ${session.user.name} (${roleLabel(session.user.role)}).`
-        : `Switched demo sandbox to ${session.user.name} (${roleLabel(session.user.role)}).`,
-      'info',
-    );
-  };
-
   const handleSwitchRole = async (role: UserRole) => {
     if (currentUser?.role === role || switchingRole) return;
     setSwitchingRole(true);
@@ -201,7 +176,6 @@ export default function App() {
       const session = await api.switchRole(role);
       setCurrentUser(session.user);
       setClientIp(session.clientIp);
-      setAuthMethod(session.authMethod);
       setStageFilter('all');
       setSearch('');
       showNotice(
@@ -213,14 +187,6 @@ export default function App() {
     } finally {
       setSwitchingRole(false);
     }
-  };
-
-  const handleSignOut = async () => {
-    await api.logout();
-    setCurrentUser(null);
-    setSignedOut(true);
-    setSelectedStudentId(null);
-    setSignInOpen(true);
   };
 
   const handleStudentUpdated = useCallback(() => {
@@ -276,38 +242,17 @@ export default function App() {
             <ShieldCheck className="h-6 w-6 text-[#83D7EA]" />
           </div>
           <p className="mt-4 font-display text-lg font-semibold text-[#172544]">CampusVault EduCRM</p>
-          <p className="mt-1 text-sm text-[#4688BD]">
-            {signedOut
-              ? 'Session ended. Sign in with your verified employee account to resume.'
-              : 'Establishing encrypted office session...'}
-          </p>
-          {signedOut && (
-            <div className="mt-5 flex flex-col gap-2">
-              <button
-                type="button"
-                onClick={() => setSignInOpen(true)}
-                className="w-full rounded-md bg-[#304B8E] px-4 py-2 text-sm font-medium text-white hover:bg-[#243A70]"
-              >
-                Employee Sign-In
-              </button>
-              {meta?.demoSwitchAllowed && (
-                <button
-                  type="button"
-                  onClick={() => void handleSwitchRole('manager').then(() => setSignedOut(false))}
-                  className="w-full rounded-md border border-[#DCDAC6] bg-[#F7F6EE] px-4 py-2 text-xs font-medium text-[#304B8E] hover:bg-[#E5F6FA]"
-                >
-                  Open Demo Evaluation Sandbox
-                </button>
-              )}
-            </div>
+          <p className="mt-1 text-sm text-[#4688BD]">Establishing encrypted office session...</p>
+          {meta?.demoSwitchAllowed && (
+            <button
+              type="button"
+              onClick={() => void handleSwitchRole('manager')}
+              className="mt-5 w-full rounded-md bg-[#304B8E] px-4 py-2 text-sm font-medium text-white hover:bg-[#243A70]"
+            >
+              Open Workspace
+            </button>
           )}
         </div>
-        <EmployeeSignInModal
-          open={signInOpen}
-          onClose={() => setSignInOpen(false)}
-          meta={meta}
-          onAuthenticated={applyAuthenticatedSession}
-        />
       </div>
     );
   }
@@ -409,8 +354,8 @@ export default function App() {
           </div>
         </nav>
 
-        {/* Presentation Role Switcher (front & center) + Staff Sign-In tucked below */}
-        <div className="border-t border-[#DCDAC6] bg-[#F7F6EE] p-3 space-y-2.5">
+        {/* Presentation Role Switcher */}
+        <div className="border-t border-[#DCDAC6] bg-[#F7F6EE] p-3">
           {meta?.demoSwitchAllowed && (
             <div className="space-y-1.5">
               <div className="flex items-center justify-between px-1">
@@ -459,26 +404,6 @@ export default function App() {
               })}
             </div>
           )}
-
-          <div className={`flex items-center justify-between gap-2 px-1 ${meta?.demoSwitchAllowed ? 'pt-2 border-t border-[#DCDAC6]' : ''}`}>
-            <button
-              type="button"
-              onClick={() => setSignInOpen(true)}
-              className="inline-flex items-center gap-1 text-[11px] font-medium text-[#4688BD] hover:text-[#304B8E] hover:underline"
-              title="Sign in with a verified employee account (ready for production rollout)"
-            >
-              <KeyRound className="h-3 w-3" />
-              {authMethod === 'password' ? 'Verified Login' : 'Staff Sign-In (Ready)'}
-            </button>
-            <button
-              type="button"
-              onClick={handleSignOut}
-              className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-500 hover:text-red-700"
-            >
-              <LogOut className="h-3 w-3" />
-              Exit
-            </button>
-          </div>
         </div>
       </aside>
 
@@ -636,13 +561,6 @@ export default function App() {
         meta={meta}
         currentUser={currentUser}
         onCreated={handleLeadCreated}
-      />
-
-      <EmployeeSignInModal
-        open={signInOpen}
-        onClose={() => setSignInOpen(false)}
-        meta={meta}
-        onAuthenticated={applyAuthenticatedSession}
       />
     </div>
   );

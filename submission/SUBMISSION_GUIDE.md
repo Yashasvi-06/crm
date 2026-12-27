@@ -12,6 +12,7 @@ Everything requested for submission is bundled in this repository and inside `/s
 | **Sample (Fake) Student Data** | `/submission/SAMPLE_STUDENTS.json` and `/submission/SAMPLE_STUDENTS.csv` (18 synthetic records) |
 | **One-Page Security Explanation** | `/submission/SECURITY_EXPLANATION.md` (plus printable **Security Brief** tab in the app) |
 | **Monthly Cost Per Counsellor** | `/submission/MONTHLY_COST_MODEL.csv` — **₹516.80 / $6.08 per counsellor/month** (25 seats, Cloud VPS, ₹12,920 / $152.00 total) |
+| **9-Slide Presentation (PPT)** | `/submission/CampusVault_EduCRM_Deck.pptx` (standalone PowerPoint file) |
 | **README Notes** | `/README.md` (setup, env vars, 58-item checklist summary, production caveats) |
 
 ## 2. Live Links

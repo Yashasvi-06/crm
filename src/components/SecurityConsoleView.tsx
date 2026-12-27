@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent } from 'react';
-import { CheckCircle2, KeyRound, Lock, RefreshCw, ShieldAlert } from 'lucide-react';
+import { CheckCircle2, Lock, RefreshCw, ShieldAlert } from 'lucide-react';
 import { api, type ApiMeta } from '../lib/api.ts';
 import type { SecurityStatusPayload, StaffMember, UserRole } from '../types.ts';
 import { formatDateTime, roleLabel } from '../lib/format.ts';
@@ -18,8 +18,6 @@ export function SecurityConsoleView({ currentUser, meta, onSwitchRole, onNotice 
   const [deviceFingerprint, setDeviceFingerprint] = useState('');
   const [ownerStaffId, setOwnerStaffId] = useState('staff-priya');
   const [busyBackup, setBusyBackup] = useState(false);
-  const [staffPasswords, setStaffPasswords] = useState<Record<string, string>>({});
-  const [savingStaffId, setSavingStaffId] = useState<string | null>(null);
 
   const loadStatus = () => {
     if (currentUser.role !== 'manager') return;
@@ -138,25 +136,6 @@ export function SecurityConsoleView({ currentUser, meta, onSwitchRole, onNotice 
     }
   };
 
-  const handleSetStaffPassword = async (staffId: string, staffName: string) => {
-    const pw = (staffPasswords[staffId] || '').trim();
-    if (pw.length < 8) {
-      onNotice('Password must be at least 8 characters.', 'warning');
-      return;
-    }
-    setSavingStaffId(staffId);
-    try {
-      await api.setStaffPassword(staffId, pw);
-      setStaffPasswords((prev) => ({ ...prev, [staffId]: '' }));
-      onNotice(`Sign-in password saved for ${staffName} (salted scrypt hash).`, 'info');
-      loadStatus();
-    } catch (err) {
-      onNotice(err instanceof Error ? err.message : 'Failed to save password.', 'error');
-    } finally {
-      setSavingStaffId(null);
-    }
-  };
-
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#DCDAC6] pb-4">
@@ -239,80 +218,6 @@ export function SecurityConsoleView({ currentUser, meta, onSwitchRole, onNotice 
                   {status.demoSwitchAllowed ? 'Sandbox switch ON (preview)' : 'Demo switch disabled'}
                 </p>
               </div>
-            </div>
-          </section>
-
-          {/* Employee Sign-In Accounts (All Staff) */}
-          <section className="rounded-md border border-[#DCDAC6] bg-white overflow-hidden">
-            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#DCDAC6] bg-[#E5F6FA]/55 px-5 py-3.5">
-              <div>
-                <h2 className="flex items-center gap-1.5 text-sm font-semibold text-[#172544]">
-                  <KeyRound className="h-4 w-4 text-[#304B8E]" />
-                  Employee Sign-In Accounts (All Staff)
-                </h2>
-                <p className="text-xs text-slate-600">
-                  Provision or reset login passwords for every Counsellor, Team Leader, and Manager. Passwords are
-                  hashed with salted <span className="font-mono">scrypt</span> and clear any active failed-login lockout.
-                </p>
-              </div>
-              <span className="rounded-md bg-white border border-[#DCDAC6] px-2.5 py-1 text-[11px] font-medium text-[#304B8E]">
-                {(status.staffDirectory || []).filter((s) => s.passwordConfigured).length}/
-                {(status.staffDirectory || []).length} Configured
-              </span>
-            </div>
-
-            <div className="overflow-x-auto">
-              <table className="w-full text-left text-xs">
-                <thead className="border-b border-[#DCDAC6] bg-[#F7F6EE] text-[#4688BD]">
-                  <tr>
-                    <th className="px-5 py-2.5 font-semibold">Employee</th>
-                    <th className="px-4 py-2.5 font-semibold">Role</th>
-                    <th className="px-4 py-2.5 font-semibold">Email</th>
-                    <th className="px-4 py-2.5 font-semibold">Sign-In Status</th>
-                    <th className="px-5 py-2.5 text-right font-semibold">Set / Reset Password</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#E9E7D8]">
-                  {(status.staffDirectory || []).map((member) => (
-                    <tr key={member.id} className="hover:bg-[#E5F6FA]/40">
-                      <td className="px-5 py-3 font-medium text-[#172544]">{member.name}</td>
-                      <td className="px-4 py-3 text-[#4688BD] font-medium">{roleLabel(member.role)}</td>
-                      <td className="px-4 py-3 font-mono text-slate-600">{member.email}</td>
-                      <td className="px-4 py-3 font-semibold">
-                        <span className={member.passwordConfigured ? 'text-emerald-700' : 'text-amber-700'}>
-                          {member.passwordConfigured ? 'Configured' : 'Not set'}
-                        </span>
-                      </td>
-                      <td className="px-5 py-2.5 text-right">
-                        <div className="inline-flex items-center justify-end gap-2">
-                          <input
-                            type="password"
-                            minLength={8}
-                            value={staffPasswords[member.id] || ''}
-                            onChange={(e) =>
-                              setStaffPasswords((prev) => ({ ...prev, [member.id]: e.target.value }))
-                            }
-                            placeholder="New password (8+ chars)"
-                            className="w-44 rounded-md border border-[#DCDAC6] bg-white px-2.5 py-1.5 text-xs text-[#172544] focus:border-[#304B8E] focus:outline-none"
-                          />
-                          <button
-                            type="button"
-                            disabled={savingStaffId === member.id || (staffPasswords[member.id] || '').trim().length < 8}
-                            onClick={() => handleSetStaffPassword(member.id, member.name)}
-                            className="rounded-md bg-[#304B8E] px-3 py-1.5 text-xs font-medium text-white hover:bg-[#243A70] disabled:opacity-45 whitespace-nowrap"
-                          >
-                            {savingStaffId === member.id
-                              ? 'Saving...'
-                              : member.passwordConfigured
-                                ? 'Reset'
-                                : 'Set Password'}
-                          </button>
-                        </div>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
             </div>
           </section>
 
