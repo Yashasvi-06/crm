@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" font-family="Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#304B8E"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4688BD"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="980" height="540" fill="#F7F6EE"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="980" height="58" fill="#304B8E"/>
+  <text x="32" y="34" font-size="18" font-weight="700" fill="#FFFFFF">CampusVault EduCRM — Office-Contained System Architecture</text>
+  <text x="948" y="34" font-size="12" font-weight="500" fill="#83D7EA" text-anchor="end">Zero Export · RBAC · Encrypted Vault</text>
+
+  <!-- External Channels Box -->
+  <rect x="28" y="88" width="210" height="390" rx="10" fill="#E5F6FA" stroke="#4688BD" stroke-width="1.5"/>
+  <text x="48" y="116" font-size="13" font-weight="700" fill="#304B8E">EXTERNAL CHANNELS</text>
+  <text x="48" y="133" font-size="11" fill="#4688BD">Inbound webhooks &amp; outbound adapters</text>
+
+  <g fill="#FFFFFF" stroke="#83D7EA" stroke-width="1.2">
+    <rect x="46" y="152" width="174" height="38" rx="6"/>
+    <rect x="46" y="200" width="174" height="38" rx="6"/>
+    <rect x="46" y="248" width="174" height="38" rx="6"/>
+    <rect x="46" y="296" width="174" height="38" rx="6"/>
+    <rect x="46" y="344" width="174" height="38" rx="6"/>
+    <rect x="46" y="392" width="174" height="38" rx="6"/>
+  </g>
+  <g font-size="12" font-weight="600" fill="#172544">
+    <text x="60" y="175">WhatsApp Business API</text>
+    <text x="60" y="223">Email (SMTP / IMAP)</text>
+    <text x="60" y="271">SMS DLT Gateway</text>
+    <text x="60" y="319">VoIP / SIP Telephony</text>
+    <text x="60" y="367">Web Chat &amp; Forms</text>
+    <text x="60" y="415">Reception Walk-In Desk</text>
+  </g>
+  <text x="48" y="458" font-size="10.5" fill="#4688BD">Unset creds → queued honestly</text>
+
+  <!-- Private Office Perimeter -->
+  <rect x="280" y="88" width="672" height="390" rx="10" fill="#F0EFE0" stroke="#304B8E" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="302" y="114" font-size="13" font-weight="700" fill="#304B8E">PRIVATE OFFICE NETWORK / VPN PERIMETER (OFFICE_ALLOWED_IPS)</text>
+
+  <!-- API / Security Gateway -->
+  <rect x="304" y="138" width="210" height="314" rx="8" fill="#FFFFFF" stroke="#4688BD" stroke-width="1.5"/>
+  <rect x="304" y="138" width="210" height="30" rx="8" fill="#4688BD"/>
+  <text x="409" y="158" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Express API &amp; Guard</text>
+  <g font-size="11.5" fill="#172544">
+    <text x="320" y="192" font-weight="600">• HMAC-SHA256 Webhook Verify</text>
+    <text x="320" y="216" font-weight="600">• Salted scrypt Auth + Lockout</text>
+    <text x="320" y="240" font-weight="600">• Device Fingerprint Allowlist</text>
+    <text x="320" y="264" font-weight="600">• Session Registry (jti Revoke)</text>
+    <text x="320" y="288" font-weight="600">• Server-Side RBAC Scoping</text>
+    <text x="320" y="312" font-weight="600">• Default-Masked PII Fields</text>
+    <text x="320" y="336" font-weight="600">• Bulk Export Blocked (403)</text>
+    <text x="320" y="360" font-weight="600">• Smart Routing &amp; Lead Score</text>
+    <text x="320" y="384" font-weight="600">• Outbound Retry Queue (3x)</text>
+    <text x="320" y="408" font-weight="600">• Real-Time SSE (/api/events)</text>
+  </g>
+  <text x="320" y="438" font-size="10.5" fill="#4688BD">server.ts · auth.ts · gateway.ts</text>
+
+  <!-- Browser Clients (3 Roles) -->
+  <rect x="546" y="138" width="186" height="196" rx="8" fill="#FFFFFF" stroke="#83D7EA" stroke-width="1.5"/>
+  <rect x="546" y="138" width="186" height="30" rx="8" fill="#304B8E"/>
+  <text x="639" y="158" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Role-Scoped Web UI</text>
+  <g font-size="11.5" fill="#172544">
+    <text x="562" y="192" font-weight="600">Counsellor</text>
+    <text x="562" y="207" font-size="10.5" fill="#4688BD">Assigned students only</text>
+    <text x="562" y="238" font-weight="600">Team Leader</text>
+    <text x="562" y="253" font-size="10.5" fill="#4688BD">Pod queue &amp; escalations</text>
+    <text x="562" y="284" font-weight="600">Manager (Director)</text>
+    <text x="562" y="299" font-size="10.5" fill="#4688BD">All campuses, devices, audit</text>
+  </g>
+  <text x="562" y="323" font-size="10" fill="#4688BD">RAM-only token · React + Vite</text>
+
+  <!-- Storage Layer -->
+  <rect x="758" y="138" width="174" height="314" rx="8" fill="#FFFFFF" stroke="#304B8E" stroke-width="1.5"/>
+  <rect x="758" y="138" width="174" height="30" rx="8" fill="#304B8E"/>
+  <text x="845" y="158" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Encrypted Storage</text>
+  <rect x="772" y="182" width="146" height="68" rx="6" fill="#E5F6FA" stroke="#4688BD" stroke-width="1.2"/>
+  <text x="845" y="204" font-size="11.5" font-weight="700" fill="#172544" text-anchor="middle">AES-256-GCM Vault</text>
+  <text x="845" y="221" font-size="10" fill="#4688BD" text-anchor="middle">data/vault.enc.json</text>
+  <text x="845" y="236" font-size="10" fill="#4688BD" text-anchor="middle">Schema v2 (Active)</text>
+
+  <rect x="772" y="264" width="146" height="62" rx="6" fill="#F7F6EE" stroke="#DCDAC6" stroke-width="1.2"/>
+  <text x="845" y="286" font-size="11.5" font-weight="700" fill="#172544" text-anchor="middle">Encrypted Backups</text>
+  <text x="845" y="303" font-size="10" fill="#4688BD" text-anchor="middle">data/backups/</text>
+  <text x="845" y="317" font-size="10" fill="#4688BD" text-anchor="middle">SHA-256 checksum verified</text>
+
+  <rect x="772" y="340" width="146" height="60" rx="6" fill="#F7F6EE" stroke="#304B8E" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="845" y="362" font-size="11.5" font-weight="700" fill="#304B8E" text-anchor="middle">PostgreSQL 16</text>
+  <text x="845" y="378" font-size="10" fill="#4688BD" text-anchor="middle">Planned target (pgcrypto)</text>
+  <text x="845" y="392" font-size="10" fill="#4688BD" text-anchor="middle">Pending deployment</text>
+
+  <text x="845" y="432" font-size="10" fill="#304B8E" text-anchor="middle" font-weight="600">DATA_ENCRYPTION_KEY</text>
+
+  <!-- Tamper-Evident Audit Box -->
+  <rect x="546" y="352" width="186" height="100" rx="8" fill="#FFFFFF" stroke="#4688BD" stroke-width="1.5"/>
+  <text x="639" y="378" font-size="12" font-weight="700" fill="#304B8E" text-anchor="middle">SHA-256 Audit Chain</text>
+  <text x="639" y="399" font-size="10.5" fill="#172544" text-anchor="middle">Immutable hash-linked log</text>
+  <text x="639" y="416" font-size="10.5" fill="#4688BD" text-anchor="middle">Live verify: /api/audit/verify</text>
+  <text x="639" y="436" font-size="10" fill="#4688BD" text-anchor="middle">PII reveal · 403 export · Logins</text>
+
+  <!-- Arrows -->
+  <line x1="238" y1="280" x2="302" y2="280" stroke="#304B8E" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <line x1="514" y1="235" x2="544" y2="235" stroke="#304B8E" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <line x1="514" y1="402" x2="544" y2="402" stroke="#4688BD" stroke-width="1.8" marker-end="url(#arrow-muted)"/>
+  <line x1="732" y1="235" x2="756" y2="235" stroke="#304B8E" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <line x1="732" y1="395" x2="756" y2="395" stroke="#4688BD" stroke-width="1.6" marker-end="url(#arrow-muted)"/>
+
+  <!-- Footer -->
+  <text x="32" y="512" font-size="11" fill="#4688BD">CampusVault EduCRM · Submission Diagram · Synthetic data only — replace vendor secrets and deploy PostgreSQL 16 prior to production.</text>
+</svg>

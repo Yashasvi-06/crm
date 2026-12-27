@@ -1,0 +1,6 @@
+{
+  "name": "CampusVault EduCRM",
+  "description": "Office-contained admissions CRM with server-side RBAC, PII masking, omnichannel student timelines, lead routing, admission pipeline tracking, and full architecture, security, and cost documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

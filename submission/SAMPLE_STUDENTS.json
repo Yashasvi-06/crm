@@ -1,0 +1,1473 @@
+{
+  "note": "100% synthetic fake student data generated from server/data.ts",
+  "count": 18,
+  "students": [
+    {
+      "id": "stu-1001",
+      "studentCode": "ADM-2027-0101",
+      "fullName": "Aarav Verma",
+      "phone": "+91 98450 48120",
+      "email": "aarav.verma.sample@example.edu",
+      "piiMasked": true,
+      "program": "B.Tech Computer Science",
+      "campus": "Bengaluru Main",
+      "intake": "July 2027",
+      "sourceChannel": "whatsapp",
+      "stage": "offer_issued",
+      "priority": "high",
+      "assignedCounsellorId": "staff-priya",
+      "assignedCounsellorName": "Priya Sharma",
+      "podId": "north",
+      "city": "Jaipur",
+      "guardianName": "Rajesh Verma",
+      "guardianPhone": "+91 98450 48121",
+      "feeEstimateUsd": 14500,
+      "nextFollowUp": "2026-12-26T15:00:00Z",
+      "lastActivityAt": "2026-12-26T09:12:00Z",
+      "createdAt": "2026-12-08T08:40:00Z",
+      "notesSummary": "Scholarship interview cleared; awaiting guardian signature on offer letter.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Priya Sharma"
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Priya Sharma"
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": true,
+          "updatedAt": "2026-12-21T14:30:00Z",
+          "verifiedBy": "Accounts Desk"
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-101",
+          "channel": "whatsapp",
+          "direction": "inbound",
+          "author": "Aarav Verma",
+          "summary": "Asked about B.Tech CS fee structure and merit scholarship",
+          "body": "Hello, I saw the Bengaluru campus brochure. Can you share the B.Tech Computer Science fee breakdown and merit scholarship eligibility for 94% board aggregate?",
+          "timestamp": "2026-12-08T08:40:00Z",
+          "status": "read"
+        },
+        {
+          "id": "m-102",
+          "channel": "call",
+          "direction": "outbound",
+          "author": "Priya Sharma",
+          "summary": "Discovery call completed via masked office VoIP relay",
+          "body": "Explained curriculum, labs, and 20% merit waiver criteria. Scheduled campus visit for parent and student on Dec 14.",
+          "timestamp": "2026-12-08T11:25:00Z",
+          "durationSec": 465,
+          "status": "logged"
+        },
+        {
+          "id": "m-103",
+          "channel": "walk_in",
+          "direction": "inbound",
+          "author": "Front Desk · Bengaluru",
+          "summary": "Campus visit completed with father Rajesh Verma",
+          "body": "Toured AI & Robotics Lab, hostel block C, and met faculty advisor. Very positive feedback on placement cell data.",
+          "timestamp": "2026-12-14T10:30:00Z",
+          "status": "logged"
+        },
+        {
+          "id": "m-104",
+          "channel": "email",
+          "direction": "outbound",
+          "author": "Priya Sharma",
+          "summary": "Conditional offer letter PDF dispatched",
+          "body": "Dear Aarav, please find your conditional offer letter with the 20% Merit Tuition Grant applied. Seat hold deadline is January 5, 2027.",
+          "timestamp": "2026-12-22T15:10:00Z",
+          "status": "delivered"
+        },
+        {
+          "id": "m-105",
+          "channel": "whatsapp",
+          "direction": "inbound",
+          "author": "Aarav Verma",
+          "summary": "Confirmed guardian will sign by Monday evening",
+          "body": "Thank you ma’am! My dad reviewed the letter. We will upload the signed acceptance copy by Monday evening.",
+          "timestamp": "2026-12-26T09:12:00Z",
+          "status": "read"
+        }
+      ]
+    },
+    {
+      "id": "stu-1002",
+      "studentCode": "ADM-2027-0102",
+      "fullName": "Meera Iyer",
+      "phone": "+91 97120 33914",
+      "email": "meera.iyer.sample@example.edu",
+      "piiMasked": true,
+      "program": "MBA Business Analytics",
+      "campus": "Pune West",
+      "intake": "July 2027",
+      "sourceChannel": "web_form",
+      "stage": "application",
+      "priority": "high",
+      "assignedCounsellorId": "staff-priya",
+      "assignedCounsellorName": "Priya Sharma",
+      "podId": "north",
+      "city": "Chennai",
+      "guardianName": "Subramanian Iyer",
+      "guardianPhone": "+91 97120 33915",
+      "feeEstimateUsd": 16200,
+      "nextFollowUp": "2026-12-25T11:00:00Z",
+      "lastActivityAt": "2026-12-24T17:20:00Z",
+      "createdAt": "2026-12-10T12:15:00Z",
+      "notesSummary": "3 years work experience at fintech firm; pending payment receipt upload.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Priya Sharma"
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Priya Sharma"
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-201",
+          "channel": "web_form",
+          "direction": "inbound",
+          "author": "Website Enquiry Form",
+          "summary": "Submitted MBA Analytics brochure request",
+          "body": "Interested in weekend hybrid vs full-time residential analytics track. CAT percentile: 88.6.",
+          "timestamp": "2026-12-10T12:15:00Z",
+          "status": "logged"
+        },
+        {
+          "id": "m-202",
+          "channel": "sms",
+          "direction": "outbound",
+          "author": "CampusVault Relay",
+          "summary": "Automated acknowledgement sent with portal link",
+          "body": "Hi Meera, thank you for enquiring about MBA Business Analytics. Your counsellor Priya will connect shortly.",
+          "timestamp": "2026-12-10T12:16:00Z",
+          "status": "delivered"
+        },
+        {
+          "id": "m-203",
+          "channel": "email",
+          "direction": "inbound",
+          "author": "Meera Iyer",
+          "summary": "Shared resume and undergrad transcripts",
+          "body": "Attached my B.Com honours transcripts and work experience letter for faculty review prior to the interview round.",
+          "timestamp": "2026-12-18T14:40:00Z",
+          "status": "read"
+        },
+        {
+          "id": "m-204",
+          "channel": "internal_note",
+          "direction": "internal",
+          "author": "Priya Sharma",
+          "summary": "Follow up overdue on application fee link",
+          "body": "Application fee receipt still pending. Reminder call needed regarding Dec 28 interview panel slot.",
+          "timestamp": "2026-12-24T17:20:00Z",
+          "status": "logged"
+        }
+      ]
+    },
+    {
+      "id": "stu-1003",
+      "studentCode": "ADM-2027-0103",
+      "fullName": "Devika Nair",
+      "phone": "+91 98801 77429",
+      "email": "devika.nair.sample@example.edu",
+      "piiMasked": true,
+      "program": "B.Des Product Design",
+      "campus": "Bengaluru Main",
+      "intake": "July 2027",
+      "sourceChannel": "walk_in",
+      "stage": "admitted",
+      "priority": "normal",
+      "assignedCounsellorId": "staff-priya",
+      "assignedCounsellorName": "Priya Sharma",
+      "podId": "north",
+      "city": "Kochi",
+      "guardianName": "Suresh Nair",
+      "guardianPhone": "+91 98801 77430",
+      "feeEstimateUsd": 13800,
+      "nextFollowUp": "2027-01-10T10:00:00Z",
+      "lastActivityAt": "2026-12-24T16:10:00Z",
+      "createdAt": "2026-11-28T09:05:00Z",
+      "notesSummary": "All documents verified and first-semester tuition confirmed.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Priya Sharma"
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Priya Sharma"
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": true,
+          "updatedAt": "2026-12-21T14:30:00Z",
+          "verifiedBy": "Accounts Desk"
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": true,
+          "updatedAt": "2026-12-23T11:45:00Z",
+          "verifiedBy": "Registrar Office"
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": true,
+          "updatedAt": "2026-12-24T16:10:00Z",
+          "verifiedBy": "Registrar Office"
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-301",
+          "channel": "walk_in",
+          "direction": "inbound",
+          "author": "Front Desk · Bengaluru",
+          "summary": "Walk-in enquiry during Design Open House",
+          "body": "Visited studio workshops with parents. Impressed with industrial prototyping lab and faculty mentorship.",
+          "timestamp": "2026-11-28T09:05:00Z",
+          "status": "logged"
+        },
+        {
+          "id": "m-302",
+          "channel": "email",
+          "direction": "outbound",
+          "author": "Admissions Office",
+          "summary": "Final admission confirmation and orientation kit",
+          "body": "Welcome to CampusVault Partner University! Your seat for B.Des Product Design (Batch 2027) is confirmed.",
+          "timestamp": "2026-12-24T16:10:00Z",
+          "status": "delivered"
+        }
+      ]
+    },
+    {
+      "id": "stu-1004",
+      "studentCode": "ADM-2027-0104",
+      "fullName": "Kabir Malhotra",
+      "phone": "+91 99102 65218",
+      "email": "kabir.malhotra.sample@example.edu",
+      "piiMasked": true,
+      "program": "M.Sc Data Science",
+      "campus": "Hyderabad East",
+      "intake": "July 2027",
+      "sourceChannel": "call",
+      "stage": "campus_visit",
+      "priority": "normal",
+      "assignedCounsellorId": "staff-priya",
+      "assignedCounsellorName": "Priya Sharma",
+      "podId": "north",
+      "city": "Delhi",
+      "guardianName": "Vikram Malhotra",
+      "guardianPhone": "+91 99102 65219",
+      "feeEstimateUsd": 11900,
+      "nextFollowUp": "2026-12-27T14:00:00Z",
+      "lastActivityAt": "2026-12-23T13:05:00Z",
+      "createdAt": "2026-12-12T10:30:00Z",
+      "notesSummary": "Confirmed virtual campus walkthrough for Dec 27 afternoon.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-401",
+          "channel": "call",
+          "direction": "inbound",
+          "author": "Inbound Reception Line",
+          "summary": "Asked about Python/ML capstone projects and research labs",
+          "body": "Student currently finishing B.Sc Statistics. Interested in applied NLP track and TA stipend availability.",
+          "timestamp": "2026-12-12T10:30:00Z",
+          "durationSec": 312,
+          "status": "logged"
+        },
+        {
+          "id": "m-402",
+          "channel": "whatsapp",
+          "direction": "outbound",
+          "author": "Priya Sharma",
+          "summary": "Shared faculty research booklet and lab tour slot",
+          "body": "Hi Kabir, sending over our 2027 Data Science curriculum PDF. Your virtual lab walkthrough is booked for Dec 27 at 2:00 PM IST.",
+          "timestamp": "2026-12-23T13:05:00Z",
+          "status": "read"
+        }
+      ]
+    },
+    {
+      "id": "stu-1005",
+      "studentCode": "ADM-2027-0105",
+      "fullName": "Sanya Kapoor",
+      "phone": "+91 98201 19043",
+      "email": "sanya.kapoor.sample@example.edu",
+      "piiMasked": true,
+      "program": "BBA International Business",
+      "campus": "Pune West",
+      "intake": "July 2027",
+      "sourceChannel": "whatsapp",
+      "stage": "contacted",
+      "priority": "normal",
+      "assignedCounsellorId": "staff-priya",
+      "assignedCounsellorName": "Priya Sharma",
+      "podId": "north",
+      "city": "Mumbai",
+      "guardianName": "Deepak Kapoor",
+      "guardianPhone": "+91 98201 19044",
+      "feeEstimateUsd": 10800,
+      "nextFollowUp": "2026-12-26T16:30:00Z",
+      "lastActivityAt": "2026-12-25T15:12:00Z",
+      "createdAt": "2026-12-19T11:20:00Z",
+      "notesSummary": "Comparing semester-abroad partner universities in Germany and Singapore.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-501",
+          "channel": "whatsapp",
+          "direction": "inbound",
+          "author": "Sanya Kapoor",
+          "summary": "Asked about dual-degree exchange semester partners",
+          "body": "Do students in BBA International Business get guaranteed exchange slots in Year 3?",
+          "timestamp": "2026-12-19T11:20:00Z",
+          "status": "read"
+        },
+        {
+          "id": "m-502",
+          "channel": "call",
+          "direction": "outbound",
+          "author": "Priya Sharma",
+          "summary": "Initial counselling call · exchange options explained",
+          "body": "Walked through 14 partner universities and IELTS exemption policy. Parent wants callback on Dec 26 evening.",
+          "timestamp": "2026-12-25T15:12:00Z",
+          "durationSec": 280,
+          "status": "logged"
+        }
+      ]
+    },
+    {
+      "id": "stu-1006",
+      "studentCode": "ADM-2027-0106",
+      "fullName": "Rishi Chatterjee",
+      "phone": "+91 98300 44210",
+      "email": "rishi.chatterjee.sample@example.edu",
+      "piiMasked": true,
+      "program": "PGDM Finance & Strategy",
+      "campus": "Pune West",
+      "intake": "July 2027",
+      "sourceChannel": "email",
+      "stage": "enquiry",
+      "priority": "high",
+      "assignedCounsellorId": "staff-priya",
+      "assignedCounsellorName": "Priya Sharma",
+      "podId": "north",
+      "city": "Kolkata",
+      "guardianName": "Amit Chatterjee",
+      "guardianPhone": "+91 98300 44211",
+      "feeEstimateUsd": 15100,
+      "nextFollowUp": "2026-12-26T12:00:00Z",
+      "lastActivityAt": "2026-12-26T07:45:00Z",
+      "createdAt": "2026-12-26T07:45:00Z",
+      "notesSummary": "Fresh email enquiry about early-bird waiver and placement report.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-601",
+          "channel": "email",
+          "direction": "inbound",
+          "author": "Rishi Chatterjee",
+          "summary": "Enquiry on PGDM Finance eligibility and cut-offs",
+          "body": "I scored 86% in XAT mock series and hold a B.Com degree. Please share the placement report and January admission dates.",
+          "timestamp": "2026-12-26T07:45:00Z",
+          "status": "read"
+        }
+      ]
+    },
+    {
+      "id": "stu-1007",
+      "studentCode": "ADM-2027-0107",
+      "fullName": "Tanvi Joshi",
+      "phone": "+91 94220 88103",
+      "email": "tanvi.joshi.sample@example.edu",
+      "piiMasked": true,
+      "program": "B.Tech Computer Science",
+      "campus": "Pune West",
+      "intake": "July 2027",
+      "sourceChannel": "web_form",
+      "stage": "admitted",
+      "priority": "normal",
+      "assignedCounsellorId": "staff-arjun",
+      "assignedCounsellorName": "Arjun Nair",
+      "podId": "north",
+      "city": "Nagpur",
+      "guardianName": "Prakash Joshi",
+      "guardianPhone": "+91 94220 88104",
+      "feeEstimateUsd": 14500,
+      "nextFollowUp": "2027-01-12T09:30:00Z",
+      "lastActivityAt": "2026-12-23T18:00:00Z",
+      "createdAt": "2026-11-25T13:10:00Z",
+      "notesSummary": "Hostel room allocated; orientation link sent.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Arjun Nair"
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Arjun Nair"
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": true,
+          "updatedAt": "2026-12-21T14:30:00Z",
+          "verifiedBy": "Accounts Desk"
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": true,
+          "updatedAt": "2026-12-23T11:45:00Z",
+          "verifiedBy": "Registrar Office"
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": true,
+          "updatedAt": "2026-12-24T16:10:00Z",
+          "verifiedBy": "Registrar Office"
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-701",
+          "channel": "web_form",
+          "direction": "inbound",
+          "author": "Website Enquiry Form",
+          "summary": "Requested CSE syllabus and JEE score waiver info",
+          "body": "Looking for scholarship slab details for 95.8 percentile JEE Mains.",
+          "timestamp": "2026-11-25T13:10:00Z",
+          "status": "logged"
+        },
+        {
+          "id": "m-702",
+          "channel": "sms",
+          "direction": "outbound",
+          "author": "Admissions Office",
+          "summary": "Enrollment confirmed SMS dispatched",
+          "body": "Seat confirmed for B.Tech Computer Science at Pune West Campus. Student ID assigned.",
+          "timestamp": "2026-12-23T18:00:00Z",
+          "status": "delivered"
+        }
+      ]
+    },
+    {
+      "id": "stu-1008",
+      "studentCode": "ADM-2027-0108",
+      "fullName": "Vikramaditya Rao",
+      "phone": "+91 98490 55412",
+      "email": "vikram.rao.sample@example.edu",
+      "piiMasked": true,
+      "program": "MBA Business Analytics",
+      "campus": "Hyderabad East",
+      "intake": "July 2027",
+      "sourceChannel": "call",
+      "stage": "offer_issued",
+      "priority": "high",
+      "assignedCounsellorId": "staff-arjun",
+      "assignedCounsellorName": "Arjun Nair",
+      "podId": "north",
+      "city": "Hyderabad",
+      "guardianName": "Lakshmi Rao",
+      "guardianPhone": "+91 98490 55413",
+      "feeEstimateUsd": 16200,
+      "nextFollowUp": "2026-12-24T15:00:00Z",
+      "lastActivityAt": "2026-12-22T11:30:00Z",
+      "createdAt": "2026-12-02T14:25:00Z",
+      "notesSummary": "Offer issued; waiting for education loan sanction letter from bank.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Arjun Nair"
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Arjun Nair"
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": true,
+          "updatedAt": "2026-12-21T14:30:00Z",
+          "verifiedBy": "Accounts Desk"
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-801",
+          "channel": "call",
+          "direction": "inbound",
+          "author": "Inbound Reception Line",
+          "summary": "Enquired on corporate sponsorship & loan partners",
+          "body": "Has 4 years IT consulting experience. Asked about SBI/HDFC tie-up documentation.",
+          "timestamp": "2026-12-02T14:25:00Z",
+          "durationSec": 520,
+          "status": "logged"
+        },
+        {
+          "id": "m-802",
+          "channel": "email",
+          "direction": "outbound",
+          "author": "Arjun Nair",
+          "summary": "Sent bonafide fee schedule for bank loan processing",
+          "body": "Attached the stamped tuition breakdown required by your bank manager for loan approval.",
+          "timestamp": "2026-12-22T11:30:00Z",
+          "status": "delivered"
+        }
+      ]
+    },
+    {
+      "id": "stu-1009",
+      "studentCode": "ADM-2027-0109",
+      "fullName": "Ishaan Gupta",
+      "phone": "+91 98111 23098",
+      "email": "ishaan.gupta.sample@example.edu",
+      "piiMasked": true,
+      "program": "B.Tech Computer Science",
+      "campus": "Bengaluru Main",
+      "intake": "July 2027",
+      "sourceChannel": "sms",
+      "stage": "application",
+      "priority": "normal",
+      "assignedCounsellorId": "staff-arjun",
+      "assignedCounsellorName": "Arjun Nair",
+      "podId": "north",
+      "city": "Noida",
+      "guardianName": "Sanjay Gupta",
+      "guardianPhone": "+91 98111 23099",
+      "feeEstimateUsd": 14500,
+      "nextFollowUp": "2026-12-27T10:30:00Z",
+      "lastActivityAt": "2026-12-24T09:50:00Z",
+      "createdAt": "2026-12-11T16:10:00Z",
+      "notesSummary": "Documents uploaded; interview panel pending scheduling.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Arjun Nair"
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Arjun Nair"
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-901",
+          "channel": "sms",
+          "direction": "inbound",
+          "author": "Ishaan Gupta",
+          "summary": "Replied to education fair SMS campaign",
+          "body": "YES interested in B.Tech AI & CS admissions callback.",
+          "timestamp": "2026-12-11T16:10:00Z",
+          "status": "logged"
+        },
+        {
+          "id": "m-902",
+          "channel": "whatsapp",
+          "direction": "outbound",
+          "author": "Arjun Nair",
+          "summary": "Confirmed transcript receipt",
+          "body": "Received your marksheets safely on the portal. Will share interview slot shortly.",
+          "timestamp": "2026-12-24T09:50:00Z",
+          "status": "read"
+        }
+      ]
+    },
+    {
+      "id": "stu-1010",
+      "studentCode": "ADM-2027-0110",
+      "fullName": "Anika Bose",
+      "phone": "+91 98311 71045",
+      "email": "anika.bose.sample@example.edu",
+      "piiMasked": true,
+      "program": "B.Des Product Design",
+      "campus": "Pune West",
+      "intake": "July 2027",
+      "sourceChannel": "whatsapp",
+      "stage": "campus_visit",
+      "priority": "normal",
+      "assignedCounsellorId": "staff-arjun",
+      "assignedCounsellorName": "Arjun Nair",
+      "podId": "north",
+      "city": "Kolkata",
+      "guardianName": "Dipankar Bose",
+      "guardianPhone": "+91 98311 71046",
+      "feeEstimateUsd": 13800,
+      "nextFollowUp": "2026-12-28T11:30:00Z",
+      "lastActivityAt": "2026-12-23T14:40:00Z",
+      "createdAt": "2026-12-15T10:00:00Z",
+      "notesSummary": "Portfolio reviewed by design faculty; encouraged to visit studio.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-1001",
+          "channel": "whatsapp",
+          "direction": "inbound",
+          "author": "Anika Bose",
+          "summary": "Shared Behance portfolio guidelines query",
+          "body": "How many industrial sketching pieces should I include in my undergraduate portfolio?",
+          "timestamp": "2026-12-15T10:00:00Z",
+          "status": "read"
+        }
+      ]
+    },
+    {
+      "id": "stu-1011",
+      "studentCode": "ADM-2027-0111",
+      "fullName": "Zoya Khan",
+      "phone": "+91 99203 60871",
+      "email": "zoya.khan.sample@example.edu",
+      "piiMasked": true,
+      "program": "M.Sc Data Science",
+      "campus": "Hyderabad East",
+      "intake": "July 2027",
+      "sourceChannel": "web_form",
+      "stage": "admitted",
+      "priority": "normal",
+      "assignedCounsellorId": "staff-neha",
+      "assignedCounsellorName": "Neha Deshmukh",
+      "podId": "south",
+      "city": "Mumbai",
+      "guardianName": "Tariq Khan",
+      "guardianPhone": "+91 99203 60872",
+      "feeEstimateUsd": 11900,
+      "nextFollowUp": "2027-01-15T10:00:00Z",
+      "lastActivityAt": "2026-12-22T17:15:00Z",
+      "createdAt": "2026-11-22T11:50:00Z",
+      "notesSummary": "Completed all formalities and requested airport pickup guide.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Neha Deshmukh"
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Neha Deshmukh"
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": true,
+          "updatedAt": "2026-12-21T14:30:00Z",
+          "verifiedBy": "Accounts Desk"
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": true,
+          "updatedAt": "2026-12-23T11:45:00Z",
+          "verifiedBy": "Registrar Office"
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": true,
+          "updatedAt": "2026-12-24T16:10:00Z",
+          "verifiedBy": "Registrar Office"
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-1101",
+          "channel": "web_form",
+          "direction": "inbound",
+          "author": "Website Enquiry Form",
+          "summary": "Requested syllabus PDF for M.Sc Data Science",
+          "body": "Looking for July 2027 batch details and hostel availability.",
+          "timestamp": "2026-11-22T11:50:00Z",
+          "status": "logged"
+        }
+      ]
+    },
+    {
+      "id": "stu-1012",
+      "studentCode": "ADM-2027-0112",
+      "fullName": "Nikhil Menon",
+      "phone": "+91 94440 21834",
+      "email": "nikhil.menon.sample@example.edu",
+      "piiMasked": true,
+      "program": "PGDM Finance & Strategy",
+      "campus": "Bengaluru Main",
+      "intake": "July 2027",
+      "sourceChannel": "walk_in",
+      "stage": "application",
+      "priority": "high",
+      "assignedCounsellorId": "staff-neha",
+      "assignedCounsellorName": "Neha Deshmukh",
+      "podId": "south",
+      "city": "Bengaluru",
+      "guardianName": "Arvind Menon",
+      "guardianPhone": "+91 94440 21835",
+      "feeEstimateUsd": 15100,
+      "nextFollowUp": "2026-12-25T16:00:00Z",
+      "lastActivityAt": "2026-12-23T12:15:00Z",
+      "createdAt": "2026-12-09T15:30:00Z",
+      "notesSummary": "Walked in directly with transcripts; fee payment link sent.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Neha Deshmukh"
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Neha Deshmukh"
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-1201",
+          "channel": "walk_in",
+          "direction": "inbound",
+          "author": "Front Desk · Bengaluru",
+          "summary": "Direct campus walk-in for PGDM Finance",
+          "body": "Submitted physical inquiry card and requested fee waiver evaluation.",
+          "timestamp": "2026-12-09T15:30:00Z",
+          "status": "logged"
+        }
+      ]
+    },
+    {
+      "id": "stu-1013",
+      "studentCode": "ADM-2027-0113",
+      "fullName": "Aditi Kulkarni",
+      "phone": "+91 98220 91234",
+      "email": "aditi.k.sample@example.edu",
+      "piiMasked": true,
+      "program": "BBA International Business",
+      "campus": "Pune West",
+      "intake": "July 2027",
+      "sourceChannel": "whatsapp",
+      "stage": "contacted",
+      "priority": "normal",
+      "assignedCounsellorId": "staff-neha",
+      "assignedCounsellorName": "Neha Deshmukh",
+      "podId": "south",
+      "city": "Pune",
+      "guardianName": "Madhav Kulkarni",
+      "guardianPhone": "+91 98220 91235",
+      "feeEstimateUsd": 10800,
+      "nextFollowUp": "2026-12-27T11:00:00Z",
+      "lastActivityAt": "2026-12-24T10:05:00Z",
+      "createdAt": "2026-12-16T09:45:00Z",
+      "notesSummary": "Interested in digital marketing specialization inside BBA.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-1301",
+          "channel": "whatsapp",
+          "direction": "inbound",
+          "author": "Aditi Kulkarni",
+          "summary": "Enquired about hostel curfew and transport",
+          "body": "Hi! Are day-scholar bus routes available from Kothrud and Baner?",
+          "timestamp": "2026-12-16T09:45:00Z",
+          "status": "read"
+        }
+      ]
+    },
+    {
+      "id": "stu-1014",
+      "studentCode": "ADM-2027-0114",
+      "fullName": "Harshvardhan Singh",
+      "phone": "+91 98290 34712",
+      "email": "harsh.singh.sample@example.edu",
+      "piiMasked": true,
+      "program": "B.Tech Computer Science",
+      "campus": "Hyderabad East",
+      "intake": "January 2028",
+      "sourceChannel": "email",
+      "stage": "deferred",
+      "priority": "low",
+      "assignedCounsellorId": "staff-neha",
+      "assignedCounsellorName": "Neha Deshmukh",
+      "podId": "south",
+      "city": "Udaipur",
+      "guardianName": "Bhanu Singh",
+      "guardianPhone": "+91 98290 34713",
+      "feeEstimateUsd": 14500,
+      "nextFollowUp": "2027-03-01T10:00:00Z",
+      "lastActivityAt": "2026-12-19T14:20:00Z",
+      "createdAt": "2026-12-03T12:00:00Z",
+      "notesSummary": "Requested deferment to January 2028 intake due to family relocation.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-1401",
+          "channel": "email",
+          "direction": "inbound",
+          "author": "Harshvardhan Singh",
+          "summary": "Deferment request submitted",
+          "body": "We are relocating abroad temporarily and would like to resume admission discussions for the January 2028 batch.",
+          "timestamp": "2026-12-19T14:20:00Z",
+          "status": "read"
+        }
+      ]
+    },
+    {
+      "id": "stu-1015",
+      "studentCode": "ADM-2027-0115",
+      "fullName": "Ritika Sen",
+      "phone": "+91 98740 12098",
+      "email": "ritika.sen.sample@example.edu",
+      "piiMasked": true,
+      "program": "MBA Business Analytics",
+      "campus": "Bengaluru Main",
+      "intake": "July 2027",
+      "sourceChannel": "whatsapp",
+      "stage": "enquiry",
+      "priority": "high",
+      "assignedCounsellorId": null,
+      "assignedCounsellorName": "Unassigned",
+      "podId": "unassigned",
+      "city": "Bhubaneswar",
+      "guardianName": "Soumya Sen",
+      "guardianPhone": "+91 98740 12099",
+      "feeEstimateUsd": 16200,
+      "nextFollowUp": "2026-12-26T14:00:00Z",
+      "lastActivityAt": "2026-12-26T08:50:00Z",
+      "createdAt": "2026-12-26T08:50:00Z",
+      "notesSummary": "New WhatsApp campaign lead awaiting Team Leader assignment.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-1501",
+          "channel": "whatsapp",
+          "direction": "inbound",
+          "author": "Ritika Sen",
+          "summary": "Asked for brochure & scholarship deadline",
+          "body": "Hello, I want details on MBA Business Analytics placement packages and round-1 scholarship cutoff.",
+          "timestamp": "2026-12-26T08:50:00Z",
+          "status": "read"
+        }
+      ]
+    },
+    {
+      "id": "stu-1016",
+      "studentCode": "ADM-2027-0116",
+      "fullName": "Pranav Reddy",
+      "phone": "+91 90001 44589",
+      "email": "pranav.reddy.sample@example.edu",
+      "piiMasked": true,
+      "program": "M.Sc Data Science",
+      "campus": "Hyderabad East",
+      "intake": "July 2027",
+      "sourceChannel": "web_form",
+      "stage": "enquiry",
+      "priority": "normal",
+      "assignedCounsellorId": null,
+      "assignedCounsellorName": "Unassigned",
+      "podId": "unassigned",
+      "city": "Visakhapatnam",
+      "guardianName": "Srinivas Reddy",
+      "guardianPhone": "+91 90001 44590",
+      "feeEstimateUsd": 11900,
+      "nextFollowUp": "2026-12-26T17:00:00Z",
+      "lastActivityAt": "2026-12-26T09:30:00Z",
+      "createdAt": "2026-12-26T09:30:00Z",
+      "notesSummary": "Fresh web enquiry; ready for round-robin routing.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-1601",
+          "channel": "web_form",
+          "direction": "inbound",
+          "author": "Website Enquiry Form",
+          "summary": "Submitted callback request for Data Science",
+          "body": "Looking to transition from mechanical engineering into analytics. Available for calls after 4 PM.",
+          "timestamp": "2026-12-26T09:30:00Z",
+          "status": "logged"
+        }
+      ]
+    },
+    {
+      "id": "stu-1017",
+      "studentCode": "ADM-2027-0117",
+      "fullName": "Nandini Pillai",
+      "phone": "+91 98470 31290",
+      "email": "nandini.pillai.sample@example.edu",
+      "piiMasked": true,
+      "program": "B.Des Product Design",
+      "campus": "Bengaluru Main",
+      "intake": "July 2027",
+      "sourceChannel": "call",
+      "stage": "contacted",
+      "priority": "normal",
+      "assignedCounsellorId": "staff-arjun",
+      "assignedCounsellorName": "Arjun Nair",
+      "podId": "north",
+      "city": "Trivandrum",
+      "guardianName": "Ramesh Pillai",
+      "guardianPhone": "+91 98470 31291",
+      "feeEstimateUsd": 13800,
+      "nextFollowUp": "2026-12-26T18:00:00Z",
+      "lastActivityAt": "2026-12-25T11:45:00Z",
+      "createdAt": "2026-12-20T13:15:00Z",
+      "notesSummary": "Requested design aptitude test sample papers.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-1701",
+          "channel": "call",
+          "direction": "inbound",
+          "author": "Inbound Reception Line",
+          "summary": "Design aptitude test prep enquiry",
+          "body": "Asked if previous year aptitude questions are shared before the January entrance test.",
+          "timestamp": "2026-12-20T13:15:00Z",
+          "durationSec": 210,
+          "status": "logged"
+        }
+      ]
+    },
+    {
+      "id": "stu-1018",
+      "studentCode": "ADM-2027-0118",
+      "fullName": "Siddharth Jain",
+      "phone": "+91 98260 77812",
+      "email": "siddharth.jain.sample@example.edu",
+      "piiMasked": true,
+      "program": "PGDM Finance & Strategy",
+      "campus": "Pune West",
+      "intake": "July 2027",
+      "sourceChannel": "sms",
+      "stage": "offer_issued",
+      "priority": "high",
+      "assignedCounsellorId": "staff-neha",
+      "assignedCounsellorName": "Neha Deshmukh",
+      "podId": "south",
+      "city": "Indore",
+      "guardianName": "Manoj Jain",
+      "guardianPhone": "+91 98260 77813",
+      "feeEstimateUsd": 15100,
+      "nextFollowUp": "2026-12-27T12:30:00Z",
+      "lastActivityAt": "2026-12-25T16:40:00Z",
+      "createdAt": "2026-12-05T10:10:00Z",
+      "notesSummary": "Strong finance background; comparing installment schedule.",
+      "documents": [
+        {
+          "id": "doc-id",
+          "label": "Government ID Proof",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Neha Deshmukh"
+        },
+        {
+          "id": "doc-transcripts",
+          "label": "Academic Transcripts",
+          "verified": true,
+          "updatedAt": "2026-12-18T10:15:00Z",
+          "verifiedBy": "Neha Deshmukh"
+        },
+        {
+          "id": "doc-fee",
+          "label": "Application Fee Receipt",
+          "verified": true,
+          "updatedAt": "2026-12-21T14:30:00Z",
+          "verifiedBy": "Accounts Desk"
+        },
+        {
+          "id": "doc-offer",
+          "label": "Signed Offer Acceptance",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        },
+        {
+          "id": "doc-enroll",
+          "label": "Seat Confirmation & Hostel Form",
+          "verified": false,
+          "updatedAt": null,
+          "verifiedBy": null
+        }
+      ],
+      "messages": [
+        {
+          "id": "m-1801",
+          "channel": "sms",
+          "direction": "inbound",
+          "author": "Siddharth Jain",
+          "summary": "Requested tuition installment breakdown",
+          "body": "Can I split Semester 1 tuition into two installments before joining?",
+          "timestamp": "2026-12-25T16:40:00Z",
+          "status": "logged"
+        }
+      ]
+    }
+  ]
+}

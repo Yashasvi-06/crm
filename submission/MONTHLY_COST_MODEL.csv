@@ -1,0 +1,23 @@
+CAMPUSVAULT — MONTHLY COST PER COUNSELLOR,,,
+Planning scenario,Cloud VPS,,
+Active counsellors,25,
+Exchange rate (INR / USD),85,
+,,,
+MONTHLY COST BUILD-UP,,,
+Cost component,Monthly cost (INR),Monthly cost (USD),Basis / explanation
+App hosting / server,4250.00,50.00,Existing calculator VPS base + one scale increment per 40-seat block.
+Encrypted backups + TLS,510.00,6.00,Existing estimate; validate backup storage, retention and restore requirements.
+WhatsApp + SMS usage,4080.00,48.00,Existing per-counsellor allowance; replace with actual vendor tariffs and traffic.
+VoIP / SIP usage,2805.00,33.00,Existing per-counsellor allowance; replace with call-volume/provider quote.
+Maintenance / patching,1275.00,15.00,Existing monthly allowance.
+Production PostgreSQL,0.00,0.00,Optional additional cost; latest checklist confirms PostgreSQL integration is pending (not yet deployed).
+Email provider,0.00,0.00,Optional; depends on institutional email arrangement.
+Monitoring / alerting,0.00,0.00,Optional production allowance.
+Object storage / scanning,0.00,0.00,Optional; only add when selected, implemented and priced.
+Monthly subtotal (before contingency),12920.00,152.00,Sum of recurring cost lines.
+Contingency,0.00,0.00,Planning buffer applied to monthly subtotal (0%).
+TOTAL MONTHLY COST,12920.00,152.00,Modelled monthly operating bill.
+COST PER COUNSELLOR / MONTH,516.80,6.08,Total monthly cost divided by active counsellor count.
+On-prem hardware amortisation (optional),1151.04,13.54,Separate planning equivalent; do not add to VPS scenario.
+IMPORTANT,This is an editable planning model, not a vendor quote or audited production TCO.,,
+Current build caveat,PostgreSQL is a production target and is NOT deployed in this build. Persistence currently uses AES-256-GCM encrypted file storage (data/vault.enc.json).,,

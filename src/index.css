@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Exact CampusVault palette sampled from user color swatch */
+  --color-cream: #F0EFE0;
+  --color-cream-soft: #F7F6EE;
+  --color-cream-border: #DCDAC6;
+  --color-sky-brand: #83D7EA;
+  --color-sky-soft: #E5F6FA;
+  --color-steel: #4688BD;
+  --color-steel-soft: #E9F2F9;
+  --color-cobalt: #304B8E;
+  --color-cobalt-dark: #243A70;
+  --color-ink: #172544;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F7F6EE;
+  color: #172544;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle diagonal employee/IP watermark inside sensitive student profile panes */
+.watermark-surface {
+  position: relative;
+}
+
+/* Hardening: hide raw student details when attempting to print */
+@media print {
+  .no-print-sensitive {
+    display: none !important;
+  }
+  .print-only-warning {
+    display: block !important;
+  }
+}
+
+.print-only-warning {
+  display: none;
+}
+
+/* Warm, unobtrusive scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C4C7B6;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4688BD;
+}
